@@ -1,0 +1,35 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+*.log
+
+# Build folders
+build/
+waves/
+
+# VSCode
+.vscode/
+
+# Temporary
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vivado
+*.jou
+*.str
+*.cache
+*.runs
+*.sim
+
+# Quartus
+db/
+incremental_db/
+
+# Generated binaries
+*.bin
+*.hex
